@@ -7,6 +7,7 @@ I will be using this fork as a means of creating easily accessible custom adjust
 # The Cataclysm Preservation Project Custom:
 
 ### Passive Anticheat
+This is a port of the 335 revampe I did [here](https://github.com/TrinityCore/TrinityCoreCustomChanges/wiki/3.3.5-Passive-Anticheat).
 
 [Branch Comparison](https://github.com/MDic-s-Preservation-Archives/The-Cataclysm-Preservation-Project-Custom/compare/master...passive-anticheat-wip)
 
