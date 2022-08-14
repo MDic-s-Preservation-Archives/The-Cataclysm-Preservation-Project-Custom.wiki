@@ -6,7 +6,7 @@ I will be using this fork as a means of creating easily accessible custom adjust
 
 # The Cataclysm Preservation Project Custom:
 
-### Passive Anticheat:
+### Passive Anticheat
 
 [Branch Comparison](https://github.com/MDic-s-Preservation-Archives/The-Cataclysm-Preservation-Project-Custom/compare/master...passive-anticheat-wip)
 
