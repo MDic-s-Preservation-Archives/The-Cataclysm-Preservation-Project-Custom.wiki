@@ -72,7 +72,7 @@ You may experience false detection hits for Teleport to Pane and Ignore Z Axis. 
 3. Apply sql/CHARACTERS_ANTICHEAT_2022_08_13_00.sql to the trinity_characters DB.
 4. Apply sql/WORLD_ANTICHEAT_2022_18_13_00.sql to the trinity_world DB.
 
-# GM cmds included:
+# GM cmds included
 
 - **.anticheat global**     Informs you if anticheat is turned on
 - **.anticheat player**     Tells you current auto reports
@@ -85,7 +85,7 @@ You may experience false detection hits for Teleport to Pane and Ignore Z Axis. 
 - **anticheat handle 0/1** Zero turns off anticheat, 1 turns on anticheat. 
 ![image](https://user-images.githubusercontent.com/16887899/166107956-b8c16ca2-83d3-4d2f-b10e-3e62c0a8e826.png)
 
-# World Console Logging:
+# World Console Logging
  Anticheat Logging\Appenders
  Currently spams into its own file
  If you want world console spam just use Logger.anticheat=3,Console Server Anticheat
