@@ -20,7 +20,7 @@
 - Configuration reloadable via .reload conf gm cmd
 ![image](https://user-images.githubusercontent.com/16887899/166107795-c757eaf9-1290-4d23-98ad-1c32753e521a.png)
 
-# Detections Provided:
+# Detections Provided
 - Fly hack
 - Teleport Hack
 - Jump Hack
@@ -56,6 +56,15 @@ If offender is a DK in the DK Starter Area they will be shackled on the spot and
 
 - Following will Jail Break a player out:
 [x] Summoned by a GM (.sum)
+
+# Common Sense Notice
+
+This anticheat is designed to operate with none modded characters. Modding characters beyond the basic stats of what they are suppose to have possible will cause issues in some cases with false flags. Using select GM CMDS while not in .gm on may cause flags as well. It goes back to the character being modified for that moment outside of stock.
+
+# Custom Map Notice
+
+Due to the unique handling and creation methods of custom maps with the GroundZ + FloorZ and player Z handling,
+You may experience false detection hits for Teleport to Pane and Ignore Z Axis. This is due to impropper creation of the custom map and not the handling of the anticheat itself.
 
 # Apply SQLs Files
 1. Files are located in the sql folder.
