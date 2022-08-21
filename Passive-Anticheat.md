@@ -44,7 +44,7 @@ players_reports_status Table:  is that logged anticheat stats for the players cu
 daily_players_reports Table: is the log of the players life time anticheat stats that is logged until purged.
 ![image](https://user-images.githubusercontent.com/16887899/166588074-758e833a-f070-4e66-a322-55e9b168ab8d.png)
 
-# Know false positives \ Feature Concerns:
+# Know false positives \ Feature Concerns
 - Ignore Control:
 Excessive Latency will cause false flags, if the lag is that bad they shouldnt even be playing on the server but it was shown that was the case in CC
 
