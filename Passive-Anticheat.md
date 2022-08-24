@@ -8,6 +8,13 @@
 - Builds (VS 2022)
 - Runs (Win 11 Pro)
 
+** View the Code**
+[Branch Comparison](https://github.com/MDic-s-Preservation-Archives/The-Cataclysm-Preservation-Project-Custom/compare/master...passive-anticheat-wip)
+
+[Patch Comparison](https://github.com/MDic-s-Preservation-Archives/The-Cataclysm-Preservation-Project-Custom/compare/master...passive-anticheat-wip.patch)
+
+[Diff Comparison](https://github.com/MDic-s-Preservation-Archives/The-Cataclysm-Preservation-Project-Custom/compare/master...passive-anticheat-wip.diff)
+
 **Description:**
 - Anticheat Passive implemented
 - Automatic Moderation options
