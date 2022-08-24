@@ -18,7 +18,7 @@ Runs (Win 11 Pro)
 
 [Diff Comparison](https://github.com/MDic-s-Preservation-Archives/The-Cataclysm-Preservation-Project-Custom/compare/master...AOE-Loot-and-Mail.diff)
 
-# Description:
+# Description
 
 This will loot all deal creatures in a radius of 30.0f. 
 
@@ -26,7 +26,7 @@ If the player's inventory is full, it will mail the excess item to them.
 
 This will only work if the player is not in a group.
 
-# CONF
+# Configuration
 
 ```
 ###################################################################################################
