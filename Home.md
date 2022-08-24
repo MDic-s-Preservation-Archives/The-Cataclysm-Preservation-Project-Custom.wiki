@@ -14,3 +14,11 @@ This is a port of the 335 revamp I did [here](https://github.com/TrinityCore/Tri
 [Patch Comparison](https://github.com/MDic-s-Preservation-Archives/The-Cataclysm-Preservation-Project-Custom/compare/master...passive-anticheat-wip.patch)
 
 [Diff Comparison](https://github.com/MDic-s-Preservation-Archives/The-Cataclysm-Preservation-Project-Custom/compare/master...passive-anticheat-wip.diff)
+
+### AOE Loot and Mail Excess
+
+[Branch Comparison](https://github.com/MDic-s-Preservation-Archives/The-Cataclysm-Preservation-Project-Custom/compare/master...AOE-Loot-and-Mail)
+
+[Patch Comparison](https://github.com/MDic-s-Preservation-Archives/The-Cataclysm-Preservation-Project-Custom/compare/master...AOE-Loot-and-Mail.patch)
+
+[Diff Comparison](https://github.com/MDic-s-Preservation-Archives/The-Cataclysm-Preservation-Project-Custom/compare/master...AOE-Loot-and-Mail.diff)
