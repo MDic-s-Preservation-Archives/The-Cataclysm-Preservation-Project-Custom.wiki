@@ -106,8 +106,7 @@ Logger.anticheat=3,Server Anticheat
 
 **RECOMMEND CONF SETTINGS**
 Confs are reloadable with .reload conf 
-```###################################################################################################
-#    Anti-Cheat System
+```#    Anti-Cheat System
 #
 #     Anticheat.Enable
 #        Description: Enables or disables the Anticheat System functionality
@@ -179,6 +178,13 @@ Anticheat.OpAckOrderHack = 1
 
 Anticheat.StricterFlyHackCheck = 1
 
+#     Anticheat.StricterDetectJumpHack
+#       Description: Checks Stricter moveflag jumping (may give false positives)
+#       Default:    0 - (Disabled)
+#                   1 - (Enabled)
+
+Anticheat.StricterDetectJumpHack = 1
+
 ###################################################################################################
 #     Automatic Moderation Features
 #
@@ -188,7 +194,7 @@ Anticheat.StricterFlyHackCheck = 1
 #       Description: Enables and Auto kick when reports reach threshhold
 #       Default:    0 - (Disabled)
 #                   1 - (Enabled)
-#       Default:    70 - (Kicks at 70 auto reports)
+#       Default:    70 - (Kick at 70 auto reports)
 #
 
 Anticheat.KickPlayer = 0
@@ -200,7 +206,7 @@ Anticheat.ReportsForKick = 70
 #       Description: Enables and Auto ban when reports reach threshhold
 #       Default:    0 - (Disabled)
 #                   1 - (Enabled)
-#       Default:    70 - (Bans at 70 auto reports)
+#       Default:    70 - (Ban at 70 auto reports)
 #
 
 Anticheat.BanPlayer = 0
@@ -229,13 +235,7 @@ Anticheat.AnnounceKick = 0
 Anticheat.AnnounceBan = 0
 Anticheat.AnnounceJail = 0
 
-# Anticheat Logging\Appenders
-# Currently spams into its own file
-# If you want world console spam just use Logger.anticheat=3,Console Server Anticheat
-
-Appender.Anticheat=2,3,15,anticheat.log,a
-Logger.anticheat=3,Server Anticheat
-
+#
 ###################################################################################################
 ```
 
